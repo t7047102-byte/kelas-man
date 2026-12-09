@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{font-family:Vazirmatn,Tahoma,sans-serif;color:#17263d;background:#f3f6fb;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+.topbar{height:70px;padding:0 clamp(18px,5vw,70px);display:flex;align-items:center;justify-content:space-between;background:#14243b;color:white}
+.brand{display:flex;align-items:center;gap:10px;color:white;text-decoration:none;font-weight:800;font-size:19px}
+.brand-icon{font-size:25px}.top-note{font-size:13px;color:#c5d2e3}
+main{width:min(1100px,92%);margin:42px auto;flex:1}
+.hero{min-height:590px;display:grid;grid-template-columns:1fr minmax(300px,430px);gap:45px;align-items:center}
+.intro h1{font-size:clamp(30px,5vw,48px);line-height:1.45;margin:14px 0;color:#14243b}
+.intro p{font-size:17px;color:#64748b;line-height:2}
+.eyebrow{color:#2563eb;font-weight:700;font-size:13px}
+.panel{background:white;padding:30px;border:1px solid #e3eaf3;border-radius:20px;box-shadow:0 18px 50px #19365c12}
+label{display:block;font-weight:600;font-size:14px;margin:15px 0 8px}
+input{width:100%;border:1px solid #d9e2ee;background:#f8fafc;border-radius:11px;padding:14px 13px;font:inherit;outline:none}
+input:focus{border-color:#3976e8;box-shadow:0 0 0 3px #3976e81a}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+button{border:0;border-radius:11px;padding:13px 15px;font:600 14px Vazirmatn,Tahoma,sans-serif;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+.primary{background:#2563eb;color:white}.secondary{background:#eaf0f8;color:#233b5b}.danger{background:#fee8e8;color:#a52b2b}
+.hint{font-size:12px;line-height:1.9;color:#7a8799;margin:17px 0 0}
+.error{color:#bd3030;font-size:13px;min-height:20px;margin-bottom:0}
+.hidden{display:none!important}
+.meeting-view{background:white;border:1px solid #e3eaf3;border-radius:18px;padding:22px;box-shadow:0 12px 40px #19365c10}
+.meeting-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.meeting-head h2{margin:5px 0;font-size:23px}.meeting-code{direction:ltr;text-align:right;color:#718096;font-size:12px;margin:0}
+.meeting-actions{display:flex;gap:9px;flex-wrap:wrap}
+.meet-frame{width:100%;height:min(72vh,720px);min-height:480px;background:#101827;border-radius:12px;overflow:hidden}
+.meet-frame iframe{border:0}
+.meeting-hint{margin-bottom:0}
+footer{text-align:center;padding:22px;color:#8491a3;font-size:12px}
+@media(max-width:760px){main{margin:25px auto}.hero{grid-template-columns:1fr;gap:22px;min-height:unset}.intro h1{font-size:32px}.panel{padding:22px}.meeting-head{align-items:flex-start;flex-direction:column}.meet-frame{min-height:520px;height:68vh}.actions{grid-template-columns:1fr}}

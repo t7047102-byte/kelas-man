@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14243b">
+  <title>کلاس من | کلاس آنلاین</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-icon">🎓</span><span id="brandName">کلاس من</span></a>
+    <span class="top-note">فضای اختصاصی یادگیری</span>
+  </header>
+
+  <main>
+    <section class="hero" id="homeView">
+      <div class="intro">
+        <span class="eyebrow">یادگیری، ساده و آنلاین</span>
+        <h1>کلاس آنلاین خودت را برگزار کن</h1>
+        <p>یک اتاق بساز یا با کد کلاس وارد جلسه شو.</p>
+      </div>
+
+      <div class="panel">
+        <label for="displayName">نام و نام خانوادگی</label>
+        <input id="displayName" autocomplete="name" maxlength="60" placeholder="مثلاً سارا احمدی">
+
+        <label for="roomCode">کد اتاق کلاس</label>
+        <input id="roomCode" maxlength="80" placeholder="مثلاً kelas-riazi-01" dir="ltr">
+
+        <div class="actions">
+          <button class="primary" id="joinBtn">ورود به کلاس</button>
+          <button class="secondary" id="createBtn">ساخت کلاس جدید</button>
+        </div>
+        <p class="hint">برای ورود، نام و کد اتاق را وارد کن. کد اتاق را فقط با افراد موردنظر به اشتراک بگذار.</p>
+        <p class="error" id="error" role="alert"></p>
+      </div>
+    </section>
+
+    <section class="meeting-view hidden" id="meetingView">
+      <div class="meeting-head">
+        <div>
+          <span class="eyebrow">جلسه آنلاین</span>
+          <h2 id="meetingTitle">کلاس</h2>
+          <p id="meetingCode" class="meeting-code"></p>
+        </div>
+        <div class="meeting-actions">
+          <button class="secondary" id="copyBtn">کپی لینک دعوت</button>
+          <button class="danger" id="leaveBtn">خروج از کلاس</button>
+        </div>
+      </div>
+      <div id="meet" class="meet-frame" aria-label="پنجره جلسه تصویری"></div>
+      <p class="hint meeting-hint">برای استفاده از دوربین و میکروفون، اجازه مرورگر را تأیید کن. این نسخه آزمایشی از سرویس عمومی Jitsi استفاده می‌کند.</p>
+    </section>
+  </main>
+
+  <footer>نسخه آزمایشی «کلاس من» · قابل توسعه برای سامانه اختصاصی</footer>
+  <script src="app.js"></script>
+</body>
+</html>
